@@ -1,8 +1,8 @@
 {
   "meta": {
     "model_name": "PropHit",
-    "last_model_run_et": "11/28/2026 01:34 AM ET",
-    "last_model_run_iso": "2026-11-28T01:34:10.312263-05:00",
+    "last_model_run_et": "11/28/2026 01:51 PM ET",
+    "last_model_run_iso": "2026-11-28T13:51:04.803803-05:00",
     "run_type": "manual_or_scheduled",
     "freeze_rule": "Started games remain frozen at their pregame projection."
   },
