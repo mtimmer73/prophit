@@ -1,14 +1,5 @@
 [
   {
-    "run_timestamp_et": "2026-11-17 11:02:36 PM",
-    "target_date": "2026-11-17",
-    "players": 0,
-    "confirmed_starters": 0,
-    "real_split_rows": 0,
-    "thin_real_split_rows": 0,
-    "locked_rows": 0
-  },
-  {
     "run_timestamp_et": "2026-11-18 02:22:31 PM",
     "target_date": "2026-11-18",
     "players": 0,
@@ -892,6 +883,15 @@
   },
   {
     "run_timestamp_et": "2026-12-22 03:42:29 PM",
+    "target_date": "2026-12-22",
+    "players": 0,
+    "confirmed_starters": 0,
+    "real_split_rows": 0,
+    "thin_real_split_rows": 0,
+    "locked_rows": 0
+  },
+  {
+    "run_timestamp_et": "2026-12-22 08:05:20 PM",
     "target_date": "2026-12-22",
     "players": 0,
     "confirmed_starters": 0,
